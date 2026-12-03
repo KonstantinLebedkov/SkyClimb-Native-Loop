@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/The-Real-John-Doe/SkyClimb-1170",
+  "commit": "897c8782be664242891a1aac79c228e0bcf80db7",
+  "localFile": "plugin-897c8782.cpp",
+  "sha256": "a3598b8f93473397e555213b165c89a07d5339a4e282b834d68f524a49a6e50d",
+  "geometryAdaptations": [
+    "Use the typed collision filter field",
+    "Use C++23 std::to_underlying",
+    "Pass the current ControlMap ToggleControls third argument"
+  ]
+}

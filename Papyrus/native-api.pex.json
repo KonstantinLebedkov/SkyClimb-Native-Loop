@@ -1,0 +1,443 @@
+{
+  "e": ">",
+  "strings": [
+    "SkyClimbIdleNative",
+    "",
+    "GetState",
+    "GotoState",
+    "Configure",
+    "Options",
+    "Claim",
+    "Finish",
+    "Take",
+    "Ack",
+    "Suspend",
+    "ClaimToken",
+    "onBeginState",
+    "onEndState",
+    "hidden",
+    "conditional",
+    "Int",
+    "None",
+    "token",
+    "vault",
+    "ObjectReference",
+    "medium",
+    "high",
+    "indicator",
+    "Jump",
+    "Bool",
+    "vaulting",
+    "ledges",
+    "String",
+    "Function that returns the current state",
+    "::State",
+    "Function that switches this object to the specified state",
+    "newState",
+    "::NoneVar",
+    "self",
+    "Event received when this state is switched to",
+    "Event received when this state is switched away from"
+  ],
+  "magic": {
+    "$bytes": "fa57c0de"
+  },
+  "version": {
+    "$bytes": "03020001"
+  },
+  "timestamp": {
+    "$bytes": "000000006ae6d751"
+  },
+  "header": [
+    "SkyClimbIdleNative.psc",
+    "lebed",
+    "KOSTJA-S_NOTE"
+  ],
+  "debug": [
+    [
+      "SkyClimbIdleNative",
+      "",
+      "GetState",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "GotoState",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Configure",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Options",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Claim",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Finish",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Take",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Ack",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "Suspend",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "ClaimToken",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "onBeginState",
+      0,
+      []
+    ],
+    [
+      "SkyClimbIdleNative",
+      "",
+      "onEndState",
+      0,
+      []
+    ]
+  ],
+  "hasdebug": 1,
+  "debugstamp": {
+    "$bytes": "000000006ae69c1a"
+  },
+  "flags": [
+    [
+      "hidden",
+      0
+    ],
+    [
+      "conditional",
+      1
+    ]
+  ],
+  "objects": [
+    {
+      "name": "SkyClimbIdleNative",
+      "parent": "",
+      "doc": "",
+      "flags": 1,
+      "state": "",
+      "vars": [],
+      "props": [],
+      "states": [
+        [
+          "",
+          [
+            [
+              "ClaimToken",
+              {
+                "type": "Int",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Finish",
+              {
+                "type": "None",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [
+                  [
+                    "token",
+                    "Int"
+                  ]
+                ],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Take",
+              {
+                "type": "Int",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [
+                  [
+                    "token",
+                    "Int"
+                  ]
+                ],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Claim",
+              {
+                "type": "Int",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Configure",
+              {
+                "type": "None",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [
+                  [
+                    "vault",
+                    "ObjectReference"
+                  ],
+                  [
+                    "medium",
+                    "ObjectReference"
+                  ],
+                  [
+                    "high",
+                    "ObjectReference"
+                  ],
+                  [
+                    "indicator",
+                    "ObjectReference"
+                  ],
+                  [
+                    "Jump",
+                    "Bool"
+                  ],
+                  [
+                    "vaulting",
+                    "Bool"
+                  ],
+                  [
+                    "ledges",
+                    "Bool"
+                  ]
+                ],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Suspend",
+              {
+                "type": "None",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Options",
+              {
+                "type": "None",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [
+                  [
+                    "Jump",
+                    "Bool"
+                  ],
+                  [
+                    "vaulting",
+                    "Bool"
+                  ],
+                  [
+                    "ledges",
+                    "Bool"
+                  ]
+                ],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "Ack",
+              {
+                "type": "None",
+                "doc": "",
+                "userflags": 0,
+                "flags": 3,
+                "params": [
+                  [
+                    "token",
+                    "Int"
+                  ]
+                ],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "GetState",
+              {
+                "type": "String",
+                "doc": "Function that returns the current state",
+                "userflags": 0,
+                "flags": 0,
+                "params": [],
+                "locals": [],
+                "ops": [
+                  [
+                    26,
+                    [
+                      [
+                        1,
+                        "::State"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            [
+              "GotoState",
+              {
+                "type": "None",
+                "doc": "Function that switches this object to the specified state",
+                "userflags": 0,
+                "flags": 0,
+                "params": [
+                  [
+                    "newState",
+                    "String"
+                  ]
+                ],
+                "locals": [
+                  [
+                    "::NoneVar",
+                    "None"
+                  ]
+                ],
+                "ops": [
+                  [
+                    23,
+                    [
+                      [
+                        1,
+                        "onEndState"
+                      ],
+                      [
+                        1,
+                        "self"
+                      ],
+                      [
+                        1,
+                        "::NoneVar"
+                      ]
+                    ]
+                  ],
+                  [
+                    13,
+                    [
+                      [
+                        1,
+                        "::State"
+                      ],
+                      [
+                        1,
+                        "newState"
+                      ]
+                    ]
+                  ],
+                  [
+                    23,
+                    [
+                      [
+                        1,
+                        "onBeginState"
+                      ],
+                      [
+                        1,
+                        "self"
+                      ],
+                      [
+                        1,
+                        "::NoneVar"
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            [
+              "onBeginState",
+              {
+                "type": "None",
+                "doc": "Event received when this state is switched to",
+                "userflags": 0,
+                "flags": 0,
+                "params": [],
+                "locals": [],
+                "ops": []
+              }
+            ],
+            [
+              "onEndState",
+              {
+                "type": "None",
+                "doc": "Event received when this state is switched away from",
+                "userflags": 0,
+                "flags": 0,
+                "params": [],
+                "locals": [],
+                "ops": []
+              }
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

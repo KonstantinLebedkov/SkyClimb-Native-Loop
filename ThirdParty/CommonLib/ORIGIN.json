@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/alandtse/CommonLibSSE-NG",
+  "commit": "bf27825961c932c940304317156c412cda8300a7",
+  "license": "GPL-3.0-or-later WITH project exceptions",
+  "scope": "Source, headers, build scripts and license notices; runtime database test fixtures are external."
+}

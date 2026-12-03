@@ -1,0 +1,14 @@
+build/
+Output/
+Package/
+Compiled/
+__pycache__/
+*.pyc
+*.obj
+*.pdb
+*.lib
+*.dll
+*.exe
+*.pex
+Notes/Release-2.0.2/
+Source/Release-2.0.2/
