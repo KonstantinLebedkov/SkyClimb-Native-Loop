@@ -13,13 +13,13 @@
     },
     {
       "path": "Build-Native.ps1",
-      "bytes": 894,
-      "sha256": "2a088c624aa1289ecbab4eb559d8d5c286915ec7636f84c510972edc91d71e8f"
+      "bytes": 795,
+      "sha256": "553fc421ccf2398c5dad0b6f4f4b8601445dee570c2abe8bac663b2d3ebaf3b7"
     },
     {
       "path": "CMakeLists.txt",
-      "bytes": 2585,
-      "sha256": "86f36fd4d0ca2145343c3b52a6f80d9650294668ebd3ef14b99cc92a971964c3"
+      "bytes": 2295,
+      "sha256": "4c4c6fb80c9e8ac4c2f382868d16407965edd548229bd6423ab9cdcc4952419b"
     },
     {
       "path": "COPYING.txt",
@@ -37,92 +37,47 @@
       "sha256": "d3a3ec90e21ae118d3653d0834a2f6d1e6d32b773cc185023824992ad4bdcfce"
     },
     {
-      "path": "Installer/1.6.1170/fomod/ModuleConfig.xml",
+      "path": "Installer/fomod/ModuleConfig.xml",
       "bytes": 543,
       "sha256": "ab6af62f7902e781be803356393e9bf8b80c53828bcf3c203895a647e5b1fadd"
     },
     {
-      "path": "Installer/1.6.1170/fomod/info.xml",
-      "bytes": 1294,
-      "sha256": "e7c52d3228e024049afd10b6decc19df6002a46ab3862b5b1dbe2e8ef71f082e"
+      "path": "Installer/fomod/info.xml",
+      "bytes": 1252,
+      "sha256": "72adbc1e55634660567706429d62758f54478a1f5e569677b96519d0945687ee"
     },
     {
-      "path": "Installer/1.6.1170/vortex_override_instructions.json",
-      "bytes": 2262,
-      "sha256": "4f51e307d0e7994261d997e6acbce4085dd64bf8b43f97141161fb49ea5f6ea8"
+      "path": "Installer/vortex_override_instructions.json",
+      "bytes": 2229,
+      "sha256": "e5dbcd3d0092069c795acea3a97f4d1c75795170dfc83c10b4cb8d7d103bb30f"
     },
     {
-      "path": "Installer/1.7.104/fomod/ModuleConfig.xml",
-      "bytes": 543,
-      "sha256": "ab6af62f7902e781be803356393e9bf8b80c53828bcf3c203895a647e5b1fadd"
-    },
-    {
-      "path": "Installer/1.7.104/fomod/info.xml",
-      "bytes": 1327,
-      "sha256": "aac9dff789c7780f64c40ff650737739c0c8349ecdc78f6d8c831545cb31dbe1"
-    },
-    {
-      "path": "Installer/1.7.104/vortex_override_instructions.json",
-      "bytes": 2294,
-      "sha256": "6bb55e75a114a5db0c5cea91b30d2b16d61cc567ea05a53ab1460a4a266d5d91"
-    },
-    {
-      "path": "Native/1.6.1170/CMakeLists.txt",
+      "path": "Native/CMakeLists.txt",
       "bytes": 1833,
       "sha256": "cf3a16ce04cb9426589eda02a07650cf7106c22e30019c262762a40aae694241"
     },
     {
-      "path": "Native/1.6.1170/EpochGate.h",
+      "path": "Native/EpochGate.h",
       "bytes": 523,
       "sha256": "7f544d8808988a2b84fb83dbd048995e3b8107bc2b8d64483cb22d2b66c0484d"
     },
     {
-      "path": "Native/1.6.1170/GateTests.cpp",
+      "path": "Native/GateTests.cpp",
       "bytes": 876,
       "sha256": "dcca05afbcbd74c47093bdc6f80734052739fc287f11ee6a063254bc7e5775e2"
     },
     {
-      "path": "Native/1.6.1170/Geometry.cpp",
+      "path": "Native/Geometry.cpp",
       "bytes": 13519,
       "sha256": "ada079314c8d5212df72d46cc6ded93b381aa871a2cd92caffa1a7cd04859f3e"
     },
     {
-      "path": "Native/1.6.1170/LoaderTests.cpp",
+      "path": "Native/LoaderTests.cpp",
       "bytes": 1468,
       "sha256": "292eee071813833556a19314ad23d0f2d790d0346898ae6e80bcffa0878df7b8"
     },
     {
-      "path": "Native/1.6.1170/main.cpp",
-      "bytes": 6365,
-      "sha256": "04fb7e97af8be60e7f7516a738589355b80bb325852210e17eb0a272e69888a6"
-    },
-    {
-      "path": "Native/1.7.104/CMakeLists.txt",
-      "bytes": 1833,
-      "sha256": "cf3a16ce04cb9426589eda02a07650cf7106c22e30019c262762a40aae694241"
-    },
-    {
-      "path": "Native/1.7.104/EpochGate.h",
-      "bytes": 523,
-      "sha256": "7f544d8808988a2b84fb83dbd048995e3b8107bc2b8d64483cb22d2b66c0484d"
-    },
-    {
-      "path": "Native/1.7.104/GateTests.cpp",
-      "bytes": 876,
-      "sha256": "dcca05afbcbd74c47093bdc6f80734052739fc287f11ee6a063254bc7e5775e2"
-    },
-    {
-      "path": "Native/1.7.104/Geometry.cpp",
-      "bytes": 13519,
-      "sha256": "ada079314c8d5212df72d46cc6ded93b381aa871a2cd92caffa1a7cd04859f3e"
-    },
-    {
-      "path": "Native/1.7.104/LoaderTests.cpp",
-      "bytes": 1468,
-      "sha256": "292eee071813833556a19314ad23d0f2d790d0346898ae6e80bcffa0878df7b8"
-    },
-    {
-      "path": "Native/1.7.104/main.cpp",
+      "path": "Native/main.cpp",
       "bytes": 6365,
       "sha256": "04fb7e97af8be60e7f7516a738589355b80bb325852210e17eb0a272e69888a6"
     },
@@ -163,13 +118,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 2660,
-      "sha256": "d5239bfcc0ae4ccf4561f71813382c80dbdc786c35aaa290174d7d1dfdf9170f"
+      "bytes": 2552,
+      "sha256": "d12bcbbd32211958052c64fc515afd2adc86c3c72d02bd6c5eed44637832024c"
     },
     {
       "path": "RELEASE-PACKAGES.md",
-      "bytes": 490,
-      "sha256": "61fc846284145e34b56f3b54140410fb08b9b3f65f40e17146aa5fe39389ef88"
+      "bytes": 330,
+      "sha256": "225f4e43ba74b40f826f4c483702bcbc7a433a49876ac0e7d2202df502756bee"
     },
     {
       "path": "Source/Upstream/LICENSE",
@@ -17588,8 +17543,8 @@
     },
     {
       "path": "Tools/package_release.py",
-      "bytes": 1244,
-      "sha256": "d5f8b259de8b6f777a15397644ae300384ada5f0ebb0166761f99866be1b3d17"
+      "bytes": 1141,
+      "sha256": "f89b7555381894073cd36ec18e31e855f245738bdd6e682135f2dd98127ebffe"
     },
     {
       "path": "Tools/rebuild_scripts.py",

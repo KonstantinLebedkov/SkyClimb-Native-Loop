@@ -1,5 +1,4 @@
 param(
-    [ValidateSet('1.6.1170','1.7.104')][string]$Runtime='1.7.104',
     [Parameter(Mandatory=$true)][string]$DependencyRoot,
     [string]$PrebuiltSDK,
     [string]$CMake='cmake',
@@ -7,8 +6,8 @@ param(
     [string]$BuildDir
 )
 $ErrorActionPreference='Stop'
-if(!$BuildDir){$BuildDir=Join-Path $PSScriptRoot "build/$Runtime"}
-$options=@('-S',$PSScriptRoot,'-B',$BuildDir,'-G',$Generator,'-A','x64',"-DCMAKE_PREFIX_PATH=$DependencyRoot","-DSKYCLIMB_RUNTIME=$Runtime")
+if(!$BuildDir){$BuildDir=Join-Path $PSScriptRoot 'build/native'}
+$options=@('-S',$PSScriptRoot,'-B',$BuildDir,'-G',$Generator,'-A','x64',"-DCMAKE_PREFIX_PATH=$DependencyRoot")
 if($PrebuiltSDK){$options+="-DSKYCLIMB_PREBUILT_SDK=$PrebuiltSDK"}
 & $CMake @options
 if($LASTEXITCODE){throw 'CMake configure failed'}

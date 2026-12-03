@@ -2,18 +2,17 @@
 
 Source code for [SkyClimb Native Loop](https://www.nexusmods.com/skyrimspecialedition/mods/197784).
 
-Release **2.1.0** provides separate packages for Skyrim **1.6.1170** / SKSE **2.2.8** and Skyrim **1.7.104** / SKSE **2.3.1**. The native plugin moves the idle detection loop out of Papyrus. The quest script handles marker initialization and recovery.
+Release **2.1.0** provides one common package. The native plugin moves the idle detection loop out of Papyrus. The quest script handles marker initialization and recovery. Use SKSE, Address Library and the base SkyClimb DLL appropriate for your installed game.
 
 ## Build
 
 Windows, Visual Studio with C++23 support, CMake 3.26+ and a static x64 vcpkg dependency prefix are required. Dependency source, licenses and port recipes are included in `ThirdParty`; see [DEPENDENCIES.md](DEPENDENCIES.md).
 
 ```powershell
-./Build-Native.ps1 -Runtime 1.6.1170 -DependencyRoot C:/dev/vcpkg_installed/x64-windows-static
-./Build-Native.ps1 -Runtime 1.7.104 -DependencyRoot C:/dev/vcpkg_installed/x64-windows-static
+./Build-Native.ps1 -DependencyRoot C:/dev/vcpkg_installed/x64-windows-static
 ```
 
-The default build compiles the included CommonLib source. `-PrebuiltSDK path/to/CommonLibSSE.lib` optionally uses a matching static SDK. Use a short build directory with `-BuildDir` if MSBuild encounters Windows path limits. The original native CMake files are retained under `Native`; use the root build adapter for portable paths.
+The default build compiles the included CommonLib source. `-PrebuiltSDK path/to/CommonLibSSE.lib` optionally uses a matching static SDK. Use a short build directory with `-BuildDir` if MSBuild encounters Windows path limits. Use the root build adapter for portable paths.
 
 Build the two Papyrus scripts with Python 3:
 
@@ -26,10 +25,10 @@ python Tools/rebuild_scripts.py
 Package a compiled DLL and the generated scripts using the included installer templates:
 
 ```powershell
-python Tools/package_release.py --runtime 1.7.104 --dll build/1.7.104/Release/SkyClimbIdleNative.dll
+python Tools/package_release.py --dll build/native/Release/SkyClimbIdleNative.dll
 ```
 
-Use `--runtime 1.6.1170` with the corresponding DLL for the other package.
+The output is `Output/Optimization-SkyClimb-Native-Loop-2.1.0.zip`. Its installer metadata includes Nexus ID **197784** and the **Patches** category.
 
 ## Credits and license
 
