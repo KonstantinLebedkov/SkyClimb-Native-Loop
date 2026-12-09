@@ -1,6 +1,7 @@
 Scriptname SkyClimbQuestScript extends Quest
 ; Compilation overlay: build.py replaces only Maintenance/OnUpdate and adds NL*.
 ; Other functions, properties and existing save variables come from the 2.0.1 PEX.
+; Tools/apply_input_guard.py then adds the 2.1.1 OnKeyDown activation guards.
 
 bool canParkour = false
 bool couldParkourLastFrame = false

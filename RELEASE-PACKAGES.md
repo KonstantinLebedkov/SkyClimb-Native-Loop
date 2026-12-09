@@ -1,9 +1,23 @@
-# Release package 2.1.0
+# Release package 2.1.1
 
-[GitHub release](https://github.com/KonstantinLebedkov/SkyClimb-Native-Loop/releases/tag/v2.1.0)
+One common installer: `Optimization-SkyClimb-Native-Loop-2.1.1.zip`.
 
-One common installer: `Optimization-SkyClimb-Native-Loop-2.1.0.zip`.
+Final repack: **December 9, 2026**, version unchanged at **2.1.1**.
+Size: **418739 bytes**.
+SHA-256: `444f093abdc1413d9e3aa822b37007ec746441af52fb5ca2342e5c664a5763d2`.
 
-SHA-256: `d1329c9513b1e58e3c9d2f6afdfc5cafe84680cc8331f28e7b7e33c54259e9f8`.
+Repository/source: **Nexus**. Mod ID: **197784**.
+Website: [SkyClimb Native Loop](https://www.nexusmods.com/skyrimspecialedition/mods/197784).
+Category: **Patches** (84). A Nexus file ID is separate and is not fabricated.
 
-Nexus ID: **197784**. Category: **Patches** (84).
+The repack preserves all six member payloads from the earlier 2.1.1 archive,
+including the DLL and both PEX files; ZIP member timestamps use December 9.
+`Tools/package_release.py` reproduces this exact archive with the final release
+DLL and scripts generated from these sources. No binary ZIP, DLL or PEX is
+tracked in the source repository.
+
+Native Vortex 2.10.1 FOMOD parsing and isolated InstallManager metadata checks
+verified Nexus provenance, ID, version and the three-file install plan. An actual
+installation in a separate portable MO2 2.5.2 profile saved `repository=Nexus`,
+`modid=197784`, `version=2.1.1.0` and the correct URL; all three files matched the ZIP.
+This does not assert live Vortex import or migration of existing manager rules.

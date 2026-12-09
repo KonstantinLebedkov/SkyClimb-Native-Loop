@@ -9,13 +9,13 @@
     "type": "attribute",
     "source": "metadata.logicalFileName",
     "key": "logicalFileName",
-    "value": "SkyClimb-Native-Loop-2.1.0.zip"
+    "value": "SkyClimb-Native-Loop-2.1.1.zip"
   },
   {
     "type": "attribute",
     "source": "metadata.version",
     "key": "version",
-    "value": "2.1.0"
+    "value": "2.1.1"
   },
   {
     "type": "attribute",
@@ -45,12 +45,12 @@
     "type": "attribute",
     "source": "metadata.shortDescription",
     "key": "shortDescription",
-    "value": "Native idle loop and initialization recovery for SkyClimb. One common package for the 1.6.1170 and 1.7.104 reference setups."
+    "value": "Native idle loop and initialization recovery for SkyClimb, with crafting-menu and text-input protection."
   },
   {
     "type": "attribute",
     "source": "metadata.description",
     "key": "description",
-    "value": "Native idle loop and initialization recovery for SkyClimb. One common package for the 1.6.1170 and 1.7.104 reference setups.\n\nRequires SKSE64 matching your installed game, Address Library for that runtime, SkyClimb with a compatible base SkyClimb.dll from SkyClimb NG, EVG Animated Traversal, Papyrus Extender, Animation Motion Revolution and Open Animation Replacer. New game required when updating from the published 2.0.1 or an older version.\n\nChoose the appropriate base DLL from SkyClimb NG (Nexus 124203). No runtime selection is needed in this package.\n\nEarlier Native Loop payloads were tested in-game on 1.6.1170 and 1.7.104. These tests concern the preceding binaries, not the rebuilt 2.1.0 DLL.\n\nThe 2.1.0 native DLL has no exact Skyrim version checks or numeric SKSE minimum. The installer does not restrict the game version. The rebuilt DLL has not yet been tested in-game. Testing on 1.7.99 and GOG 1.6.1179 is not blocked by a version allowlist; compatibility remains unverified."
+    "value": "Native idle loop and initialization recovery for SkyClimb, with crafting-menu and text-input protection.\n\nBlocks ledge detection and climbing while the Crafting Menu is open, text input is enabled, or the player is using furniture. Discards cached ledges and checks the input state again immediately before animation activation.\n\nRequires SKSE64 matching the installed game, Address Library for that runtime, SkyClimb with a compatible base SkyClimb.dll (for example from SkyClimb NG, Nexus 124203), EVG Animated Traversal, Papyrus Extender, Animation Motion Revolution and Open Animation Replacer. One common installer; no exact game-version allowlist or numeric SKSE minimum.\n\nUpdating from Native Loop 2.1.0 preserves all saved quest variables and properties; no new game is required for this update. Quit the game completely before replacing the DLL and both scripts together. Do not update during an active traversal. The earlier new-game requirement for migration from published 2.0.1 or older remains.\n\nVersion 2.1.1 passed offline native, emitted-script and packaging checks; in-game validation is pending."
   }
 ]

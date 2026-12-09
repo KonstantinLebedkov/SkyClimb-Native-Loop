@@ -13,11 +13,11 @@ for name in ['SkyClimbIdleNative.pex','SkyClimbQuestScript.pex']:
 template=ROOT/'Installer'
 for name in ['fomod/info.xml','fomod/ModuleConfig.xml','vortex_override_instructions.json']:
     entries[name]=(template/name).read_bytes()
-out=ROOT/'Output'/'Optimization-SkyClimb-Native-Loop-2.1.0.zip'
+out=ROOT/'Output'/'Optimization-SkyClimb-Native-Loop-2.1.1.zip'
 out.parent.mkdir(parents=True,exist_ok=True)
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
     for name,data in sorted(entries.items()):
-        info=zipfile.ZipInfo(name,(2026,12,3,0,0,0))
+        info=zipfile.ZipInfo(name,(2026,12,9,0,0,0))
         info.compress_type=zipfile.ZIP_DEFLATED
         z.writestr(info,data,compresslevel=9)
 with zipfile.ZipFile(out) as z: assert z.testzip() is None

@@ -1,0 +1,68 @@
+; Readable OnKeyDown reference. The release builder patches the typed baseline
+; instructions in Tools/apply_input_guard.py; this is not a standalone script.
+; No saved quest variables or properties are added or removed.
+
+Event OnKeyDown(Int KeyCode)
+    SkyClimbIdleNative.Options(UseJumpKey, EnableVaulting, EnableLedges)
+    parkourType = SkyClimbIdleNative.Claim()
+    Int claimToken = SkyClimbIdleNative.ClaimToken()
+    If climbStarted == false && parkourType >= 0
+        Actor playerRef = Game.GetPlayer()
+        climbStarted = true
+        If parkourType == 1
+            medMarkerRef.Enable()
+            Utility.Wait(0.01)
+            If !SkyClimbIdleNative.ValidateClaim(claimToken)
+                medMarkerRef.DisableNoWait()
+                climbStarted = false
+                SkyClimbIdleNative.Finish(claimToken)
+                Return
+            EndIf
+            medActivatorRef.Activate(playerRef)
+            Utility.Wait(0.05)
+            climbStarted = false
+            SkyClimbIdleNative.Finish(claimToken)
+        ElseIf parkourType == 2
+            highMarkerRef.Enable()
+            Utility.Wait(0.01)
+            If !SkyClimbIdleNative.ValidateClaim(claimToken)
+                highMarkerRef.DisableNoWait()
+                climbStarted = false
+                SkyClimbIdleNative.Finish(claimToken)
+                Return
+            EndIf
+            highActivatorRef.Activate(playerRef)
+            Utility.Wait(0.05)
+            climbStarted = false
+            SkyClimbIdleNative.Finish(claimToken)
+        ElseIf parkourType == 3
+            vaultMarkerRef.Enable()
+            Utility.Wait(0.01)
+            If !SkyClimbIdleNative.ValidateClaim(claimToken)
+                vaultMarkerRef.DisableNoWait()
+                climbStarted = false
+                SkyClimbIdleNative.Finish(claimToken)
+                Return
+            EndIf
+            vaultActivatorRef.Activate(playerRef)
+            Utility.Wait(0.05)
+            climbStarted = false
+            SkyClimbIdleNative.Finish(claimToken)
+        ElseIf parkourType == 4
+            vaultMarkerRef.Enable()
+            Utility.Wait(0.01)
+            If !SkyClimbIdleNative.ValidateClaim(claimToken)
+                vaultMarkerRef.DisableNoWait()
+                climbStarted = false
+                SkyClimbIdleNative.Finish(claimToken)
+                Return
+            EndIf
+            vaultActivatorRef.Activate(playerRef)
+            Utility.Wait(1.1)
+            vaultMarkerRef.Disable()
+            SkyClimbPapyrus.EndAnimationEarly(playerRef)
+            climbStarted = false
+            SkyClimbIdleNative.Finish(claimToken)
+        EndIf
+    EndIf
+EndEvent

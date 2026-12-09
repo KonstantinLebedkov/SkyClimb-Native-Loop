@@ -29,5 +29,12 @@ for script in ['build.py','test_recovery.py']:
 out=ROOT/'Output/Scripts'
 out.mkdir(parents=True,exist_ok=True)
 for name in ['SkyClimbQuestScript.pex','SkyClimbIdleNative.pex']:
-    (out/name).write_bytes((WORK/'Package/Scripts'/name).read_bytes())
+    data=(WORK/'Package/Scripts'/name).read_bytes()
+    baseline=ROOT/'Output/Baseline-2.1.0/Scripts'/name
+    baseline.parent.mkdir(parents=True,exist_ok=True)
+    baseline.write_bytes(data)
+    (out/name).write_bytes(data)
 print('Generated both scripts in',out)
+subprocess.run([sys.executable,str(ROOT/'Tools/apply_input_guard.py')],check=True)
+subprocess.run([sys.executable,str(WORK/'test_recovery.py')],check=True)
+subprocess.run([sys.executable,str(ROOT/'Tools/test_input_guard.py')],check=True)

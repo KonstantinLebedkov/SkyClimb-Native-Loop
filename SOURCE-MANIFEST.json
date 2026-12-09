@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -13,13 +13,13 @@
     },
     {
       "path": "Build-Native.ps1",
-      "bytes": 795,
-      "sha256": "553fc421ccf2398c5dad0b6f4f4b8601445dee570c2abe8bac663b2d3ebaf3b7"
+      "bytes": 811,
+      "sha256": "693a0c01914146fbb68e58f47f38f91f3c3e316247026ce44f5e27a2f4fffb0c"
     },
     {
       "path": "CMakeLists.txt",
-      "bytes": 2295,
-      "sha256": "4c4c6fb80c9e8ac4c2f382868d16407965edd548229bd6423ab9cdcc4952419b"
+      "bytes": 2507,
+      "sha256": "e132eed548bdd2d7226a35ec510c1b563bd8abb6c4aa864497194b6a0c1a16d1"
     },
     {
       "path": "COPYING.txt",
@@ -43,18 +43,18 @@
     },
     {
       "path": "Installer/fomod/info.xml",
-      "bytes": 1252,
-      "sha256": "72adbc1e55634660567706429d62758f54478a1f5e569677b96519d0945687ee"
+      "bytes": 1420,
+      "sha256": "a78ebf66ee552504d4029094a315e92c286b623cde7ebfc23226fab563865259"
     },
     {
       "path": "Installer/vortex_override_instructions.json",
-      "bytes": 2229,
-      "sha256": "e5dbcd3d0092069c795acea3a97f4d1c75795170dfc83c10b4cb8d7d103bb30f"
+      "bytes": 2385,
+      "sha256": "489cef42478a0b87804e561d10fb0dab3d5c76beea59f9c568944d075ec4ab45"
     },
     {
       "path": "Native/CMakeLists.txt",
-      "bytes": 1833,
-      "sha256": "cf3a16ce04cb9426589eda02a07650cf7106c22e30019c262762a40aae694241"
+      "bytes": 2019,
+      "sha256": "740cfe54c78893d41b99364ad71623e4cc43a4d31331906424a4bdf60d80b9ae"
     },
     {
       "path": "Native/EpochGate.h",
@@ -72,19 +72,34 @@
       "sha256": "ada079314c8d5212df72d46cc6ded93b381aa871a2cd92caffa1a7cd04859f3e"
     },
     {
+      "path": "Native/InputGuard.h",
+      "bytes": 1232,
+      "sha256": "ad51dc12fcbead44d5e6c0f59c25cf5116e0c69a94798a1178d71f518e0c5444"
+    },
+    {
+      "path": "Native/InputGuardTests.cpp",
+      "bytes": 1671,
+      "sha256": "251080e46ca45141a5b54881e7ebb775470f4fcd52bb2a257159dd91d97c2d89"
+    },
+    {
       "path": "Native/LoaderTests.cpp",
-      "bytes": 1468,
-      "sha256": "292eee071813833556a19314ad23d0f2d790d0346898ae6e80bcffa0878df7b8"
+      "bytes": 2033,
+      "sha256": "476c0458dc3568712fbad13055200e6854ca3145d46a9f5d396250777e344c0a"
     },
     {
       "path": "Native/main.cpp",
-      "bytes": 6365,
-      "sha256": "04fb7e97af8be60e7f7516a738589355b80bb325852210e17eb0a272e69888a6"
+      "bytes": 7511,
+      "sha256": "52072422a79e4f4e0f7d8d2866711ac09a4e9c3c1dada417e2aeaccf2236152f"
+    },
+    {
+      "path": "Papyrus/OnKeyDown-2.1.1.psc.txt",
+      "bytes": 2667,
+      "sha256": "1a6aa43e1775edc2c1241378081e2615b613018037f3aa6ceae87db412542641"
     },
     {
       "path": "Papyrus/SkyClimbIdleNative.psc",
-      "bytes": 514,
-      "sha256": "cc2b8fd9513b6ac20cfc8a15e580466cf7c1f2081a2b8a92f905a13cb95a2a68"
+      "bytes": 568,
+      "sha256": "46b6a8562380e64272af15684e4481dbb17cbe58e044c08d377c47ac3768ac47"
     },
     {
       "path": "Papyrus/SkyClimbPapyrus.psc",
@@ -98,8 +113,8 @@
     },
     {
       "path": "Papyrus/SkyClimbQuestScript.psc",
-      "bytes": 7545,
-      "sha256": "fb4059bde5e1025282c7e7955589754e625de30e4e4bf89d696dfad2f8073a78"
+      "bytes": 7623,
+      "sha256": "0038f8faa1035ce82cce6220e4d228b5fe2c421f3792358b305c601b8bbf7548"
     },
     {
       "path": "Papyrus/native-api.pex.json",
@@ -118,13 +133,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 2552,
-      "sha256": "d12bcbbd32211958052c64fc515afd2adc86c3c72d02bd6c5eed44637832024c"
+      "bytes": 4349,
+      "sha256": "5f20ebfa506c22dbb40389dced92dbd6af55f97e9ae39ed01ab71b6f3e15bb20"
     },
     {
       "path": "RELEASE-PACKAGES.md",
-      "bytes": 330,
-      "sha256": "225f4e43ba74b40f826f4c483702bcbc7a433a49876ac0e7d2202df502756bee"
+      "bytes": 1263,
+      "sha256": "d11b62545c4f003010fda9946ce6bb2798329fc5dab461118e6aa09e66c8b314"
     },
     {
       "path": "Source/Upstream/LICENSE",
@@ -17542,14 +17557,34 @@
       "sha256": "0c61e12fa5f6e2c244c5d5a1882aba3b88f959bb87e47bc982f08b92716159ce"
     },
     {
+      "path": "Tools/apply_input_guard.py",
+      "bytes": 3749,
+      "sha256": "b9f41636404d90e936516f9a4690437d46b2650484366200176a7f3e351425b0"
+    },
+    {
       "path": "Tools/package_release.py",
       "bytes": 1141,
-      "sha256": "f89b7555381894073cd36ec18e31e855f245738bdd6e682135f2dd98127ebffe"
+      "sha256": "4ee45c203f3037c6fcd311159c5bd97ada85c76e10cd795b9a151646f52c6e3c"
+    },
+    {
+      "path": "Tools/prepare_metadata.py",
+      "bytes": 2682,
+      "sha256": "114e9ffe00395a50068f07f5fccee594b6a9563215cc918c1bda58822cc952f7"
     },
     {
       "path": "Tools/rebuild_scripts.py",
-      "bytes": 1355,
-      "sha256": "b91f70871fa775ab9cfbe1b8ed7b1f64530b16aadeb3c5cc21c3f4ee006e9c5d"
+      "bytes": 1747,
+      "sha256": "0a7600e94d4ccb622861399101995300e8a1cabc997d2ebea80015c73018dddf"
+    },
+    {
+      "path": "Tools/test_input_guard.py",
+      "bytes": 3655,
+      "sha256": "1ca3619247ce269e75a881b487b263e696d3fe2d8d9c9eb8787844d7b7852629"
+    },
+    {
+      "path": "Tools/verify_package.py",
+      "bytes": 3979,
+      "sha256": "0675c813a6ee1b5566af4762a13483f510a75257dfc7c68fefdfecf00807a540"
     },
     {
       "path": "Working/Release-2.0.2/build.py",
